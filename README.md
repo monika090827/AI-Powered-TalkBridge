@@ -1,16 +1,131 @@
-# React + Vite
+# 🌐 AI-Powered TalkBridge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Breaking language barriers with an intelligent multilingual communication and learning experience.**
 
-Currently, two official plugins are available:
+TalkBridge is a multilingual communication and language-learning assistant designed to help users communicate, understand different languages, explore word meanings, improve grammar, and interact with voice and image-based features through a single interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+### 💬 1. Multilingual Chat
+- Select source and target languages.
+- Switch languages easily.
+- Enter text and explore the translation workflow.
+- Supports multiple languages, including Hindi, Kannada, Marathi, English, Tamil, and more.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📖 2. Dictionary Mode
+- Enter a word to explore its meaning and translation.
+- Designed for vocabulary building and language understanding.
 
-## Expanding the ESLint configuration
+### 🎓 3. AI Tutor
+- Enter sentences for grammar-learning workflows.
+- Designed to support sentence correction and language learning.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🎙️ 4. Voice Mode
+- Enter text and listen to it using browser-based text-to-speech.
+- Supports speech playback through the browser.
+
+### 🖼️ 5. Image Q&A
+- Upload an image.
+- Preview the selected image.
+- Designed for future image understanding and visual question-answering capabilities.
+
+## 🛠️ Technology Stack
+
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Languages:** JavaScript, HTML, CSS
+- **Voice:** Browser Speech Synthesis API
+- **Version Control:** Git and GitHub
+
+## 🏗️ Proposed AI Architecture
+
+The planned backend architecture will use a supervisor-based multi-agent approach.
+
+The supervisor agent will coordinate specialized agents for:
+- Translation
+- Dictionary and vocabulary
+- Grammar tutoring
+- Speech-to-text
+- Text-to-speech
+- Image understanding
+
+### Planned Technologies
+- Python and FastAPI
+- Google ADK
+- Gemini / Vertex AI
+- ChromaDB
+- Google Cloud
+
+*Note: These are planned integrations, not part of the current frontend implementation.*
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+- Visual Studio Code (recommended)
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/monika090827/AI-Powered-TalkBridge.git
+```
+
+Navigate to the frontend directory:
+
+```bash
+cd AI-Powered-TalkBridge/frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173/
+```
+
+## 📌 Current Implementation Status
+
+The current version is a frontend-only interactive prototype.
+
+- Responsive application interface
+- Five functional navigation modes
+- Language selection and swapping
+- Demo responses for chat, dictionary, and tutor workflows
+- Browser-based text-to-speech
+- Image upload and preview
+
+**Important:** Chat, dictionary, and tutor responses are demo placeholders. Actual AI translation, grammar analysis, dictionary lookup, speech recognition, and image understanding require future backend/API integration.
+
+## 🔮 Future Enhancements
+
+- Integrate Google ADK-based multi-agent orchestration.
+- Build Python FastAPI backend services.
+- Add real-time AI-powered multilingual translation.
+- Implement speech-to-text functionality.
+- Integrate AI-powered image understanding.
+- Add conversation history and user profiles.
+- Deploy the application on Google Cloud.
+
+## 👩‍💻 Author
+
+**Monika Gupta**
+
+Generative AI Engineer | Python | Agentic AI | RAG | Google Cloud
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and follow its development.
